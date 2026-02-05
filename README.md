@@ -1,15 +1,14 @@
 # Mi-primer-proyecto
 Proyectos nivel básico de programación
 
-# Calculadora básica en Python
+# Calculadora en Python
 Proyecto desarrollado en Python como práctica de funciones,
-condicionales y entrada de datos.
+condicionales, bucles y manejo de errores.
 
 ## Funciones
-- Suma
-- Resta
-- Multiplicación
-- División
+- Operaciones básicas 
+- Menú interactivo
+- Validación de errores
 
 ## Tecnologías
 - Python 
